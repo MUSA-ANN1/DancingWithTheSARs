@@ -1,0 +1,151 @@
+{
+ "type": "mosaic",
+ "mode": "shore",
+ "before": "2026-11-16",
+ "after": "2026-11-28",
+ "bbox": [
+  46.5,
+  36.4,
+  55,
+  47.5
+ ],
+ "size": [
+  588,
+  768
+ ],
+ "pol": "HHHH",
+ "quality_mask": "Applied before downsampling; mask values 1..254 valid, 0 and 255 excluded",
+ "quality_masked_scene_count": 6,
+ "frame_pair_dates": [
+  {
+   "before": "2026-11-16",
+   "after": "2026-11-28",
+   "track": "165",
+   "direction": "D",
+   "frame": "068"
+  },
+  {
+   "before": "2026-11-16",
+   "after": "2026-11-28",
+   "track": "165",
+   "direction": "D",
+   "frame": "069"
+  },
+  {
+   "before": "2026-11-16",
+   "after": "2026-11-28",
+   "track": "165",
+   "direction": "D",
+   "frame": "070"
+  }
+ ],
+ "unit": "dB",
+ "range": [
+  -30.0,
+  0.0
+ ],
+ "threshold": [
+  -6.1,
+  -6.4
+ ],
+ "stats": {
+  "common_coverage_pct": 100.0,
+  "before_coverage_pct": 100.0,
+  "after_coverage_pct": 100.0,
+  "coastal_zone_common_pixels": 108021,
+  "coastal_zone_coverage_pct_of_grid": 23.92,
+  "confident_coastal_pixels": 15,
+  "retreat_candidate_pixels": 0,
+  "advance_candidate_pixels": 0,
+  "retreat_pct_of_confident_coastal": 0.0,
+  "advance_pct_of_confident_coastal": 0.0,
+  "threshold_db": [
+   -6.1,
+   -6.4
+  ],
+  "confidence_rules": {
+   "threshold_margin_db": 2.0,
+   "minimum_temporal_difference_db": 3.0,
+   "coastal_band_pixels": 15
+  }
+ },
+ "category": "Coastal-zone shoreline-change screening",
+ "confidence": "exploratory; threshold and temporal-difference filters applied",
+ "evidence": [
+  "Mosaic assembled from matching repeat NISAR track/direction/frame pairs. Overlapping scenes are median-offset aligned and edge-feather blended to reduce tile seams.",
+  "The change layer is masked to the Natural Earth Caspian-water polygon; land pixels are transparent.",
+  "Shoreline-change candidates are restricted to a 15-pixel band around the Natural Earth reference shoreline.",
+  "Candidate pixels require a 2 dB margin from both date-specific thresholds and at least 3 dB temporal backscatter difference.",
+  "All contributing scenes use one consistent polarization (HHHH preferred, otherwise HVHV) and require the GCOV mask; mask values 0 and 255 are excluded before downsampling.",
+  "Water classification is exploratory; wind, waves, vegetation, soil moisture and radar geometry can mimic shoreline change.",
+  "coverage.png shows valid NISAR observation availability, not the shoreline. reference.png is Natural Earth reference geography, not an observation.",
+  "Processed 3 frame pairs; tile dates range from 2026-11-16 to 2026-11-28."
+ ],
+ "scenes": [
+  "NISAR_L2_PR_GCOV_035_165_D_068_4005_DHDH_A_20261116T154117_20261116T154153_P05036_N_F_J_001",
+  "NISAR_L2_PR_GCOV_036_165_D_068_4005_DHDH_A_20261128T154118_20261128T154154_P05036_N_F_J_001",
+  "NISAR_L2_PR_GCOV_035_165_D_069_4005_DHDH_A_20261116T154152_20261116T154158_P05036_N_P_J_001",
+  "NISAR_L2_PR_GCOV_036_165_D_069_4005_DHDH_A_20261128T154153_20261128T154159_P05036_N_P_J_001",
+  "NISAR_L2_PR_GCOV_035_165_D_070_2005_DHDH_A_20261116T154226_20261116T154301_P05036_N_F_J_001",
+  "NISAR_L2_PR_GCOV_036_165_D_070_2005_DHDH_A_20261128T154227_20261128T154301_P05036_N_F_J_001"
+ ],
+ "frame_pairs": 3,
+ "pair_id": "nov16-nov28-2026",
+ "before_date_window": [
+  "2026-11-16",
+  "2026-11-16"
+ ],
+ "after_date_window": [
+  "2026-11-28",
+  "2026-11-28"
+ ],
+ "max_composite_span_days": 7,
+ "input_audits": [
+  {
+   "scene": "NISAR_L2_PR_GCOV_035_165_D_068_4005_DHDH_A_20261116T154117_20261116T154153_P05036_N_F_J_001",
+   "polarization": "HHHH",
+   "quality_mask_used": true
+  },
+  {
+   "scene": "NISAR_L2_PR_GCOV_036_165_D_068_4005_DHDH_A_20261128T154118_20261128T154154_P05036_N_F_J_001",
+   "polarization": "HHHH",
+   "quality_mask_used": true
+  },
+  {
+   "scene": "NISAR_L2_PR_GCOV_035_165_D_069_4005_DHDH_A_20261116T154152_20261116T154158_P05036_N_P_J_001",
+   "polarization": "HHHH",
+   "quality_mask_used": true
+  },
+  {
+   "scene": "NISAR_L2_PR_GCOV_036_165_D_069_4005_DHDH_A_20261128T154153_20261128T154159_P05036_N_P_J_001",
+   "polarization": "HHHH",
+   "quality_mask_used": true
+  },
+  {
+   "scene": "NISAR_L2_PR_GCOV_035_165_D_070_2005_DHDH_A_20261116T154226_20261116T154301_P05036_N_F_J_001",
+   "polarization": "HHHH",
+   "quality_mask_used": true
+  },
+  {
+   "scene": "NISAR_L2_PR_GCOV_036_165_D_070_2005_DHDH_A_20261128T154227_20261128T154301_P05036_N_F_J_001",
+   "polarization": "HHHH",
+   "quality_mask_used": true
+  }
+ ],
+ "images": {
+  "before": "before.png",
+  "after": "after.png",
+  "water_before": "water_before.png",
+  "water_after": "water_after.png",
+  "change": "change.png",
+  "coverage": "coverage.png",
+  "reference": "reference.png"
+ },
+ "name": "caspian-sea/pairs/nov16-nov28-2026",
+ "label": "Caspian Sea basin-wide view \u00b7 2026-11-16 to 2026-11-28",
+ "lon": 50.7,
+ "lat": 41.8,
+ "encoding": "PNG RGBA: R=G=B=v, alpha 255 = valid, 0 = no data. value = lo + (v-1)/254*(hi-lo)",
+ "updated": "2026-11-30T17:06:47+00:00",
+ "elapsed_s": 422.2
+}
