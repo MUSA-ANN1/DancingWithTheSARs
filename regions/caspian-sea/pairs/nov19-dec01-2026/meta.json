@@ -1,0 +1,227 @@
+{
+ "type": "mosaic",
+ "mode": "shore",
+ "before": "2026-11-19",
+ "after": "2026-12-01",
+ "bbox": [
+  46.5,
+  36.4,
+  55,
+  47.5
+ ],
+ "size": [
+  588,
+  768
+ ],
+ "pol": "HHHH",
+ "quality_mask": "Applied before downsampling; mask values 1..254 valid, 0 and 255 excluded",
+ "quality_masked_scene_count": 14,
+ "frame_pair_dates": [
+  {
+   "before": "2026-11-19",
+   "after": "2026-12-01",
+   "track": "027",
+   "direction": "A",
+   "frame": "020"
+  },
+  {
+   "before": "2026-11-19",
+   "after": "2026-12-01",
+   "track": "027",
+   "direction": "A",
+   "frame": "021"
+  },
+  {
+   "before": "2026-11-19",
+   "after": "2026-12-01",
+   "track": "027",
+   "direction": "A",
+   "frame": "022"
+  },
+  {
+   "before": "2026-11-19",
+   "after": "2026-12-01",
+   "track": "027",
+   "direction": "A",
+   "frame": "023"
+  },
+  {
+   "before": "2026-11-19",
+   "after": "2026-12-01",
+   "track": "027",
+   "direction": "A",
+   "frame": "024"
+  },
+  {
+   "before": "2026-11-19",
+   "after": "2026-12-01",
+   "track": "027",
+   "direction": "A",
+   "frame": "025"
+  },
+  {
+   "before": "2026-11-19",
+   "after": "2026-12-01",
+   "track": "027",
+   "direction": "A",
+   "frame": "026"
+  }
+ ],
+ "unit": "dB",
+ "range": [
+  -30.0,
+  0.0
+ ],
+ "threshold": [
+  -3.1,
+  -2.9
+ ],
+ "stats": {
+  "common_coverage_pct": 100.0,
+  "before_coverage_pct": 100.0,
+  "after_coverage_pct": 100.0,
+  "coastal_zone_common_pixels": 108021,
+  "coastal_zone_coverage_pct_of_grid": 23.92,
+  "confident_coastal_pixels": 82,
+  "retreat_candidate_pixels": 0,
+  "advance_candidate_pixels": 0,
+  "retreat_pct_of_confident_coastal": 0.0,
+  "advance_pct_of_confident_coastal": 0.0,
+  "threshold_db": [
+   -3.1,
+   -2.9
+  ],
+  "confidence_rules": {
+   "threshold_margin_db": 2.0,
+   "minimum_temporal_difference_db": 3.0,
+   "coastal_band_pixels": 15
+  }
+ },
+ "category": "Coastal-zone shoreline-change screening",
+ "confidence": "exploratory; threshold and temporal-difference filters applied",
+ "evidence": [
+  "Mosaic assembled from matching repeat NISAR track/direction/frame pairs. Overlapping scenes are median-offset aligned and edge-feather blended to reduce tile seams.",
+  "The change layer is masked to the Natural Earth Caspian-water polygon; land pixels are transparent.",
+  "Shoreline-change candidates are restricted to a 15-pixel band around the Natural Earth reference shoreline.",
+  "Candidate pixels require a 2 dB margin from both date-specific thresholds and at least 3 dB temporal backscatter difference.",
+  "All contributing scenes use one consistent polarization (HHHH preferred, otherwise HVHV) and require the GCOV mask; mask values 0 and 255 are excluded before downsampling.",
+  "Water classification is exploratory; wind, waves, vegetation, soil moisture and radar geometry can mimic shoreline change.",
+  "coverage.png shows valid NISAR observation availability, not the shoreline. reference.png is Natural Earth reference geography, not an observation.",
+  "Processed 7 frame pairs; tile dates range from 2026-11-19 to 2026-12-01."
+ ],
+ "scenes": [
+  "NISAR_L2_PR_GCOV_036_027_A_020_2005_DHDH_A_20261119T012946_20261119T013021_P05036_N_F_J_001",
+  "NISAR_L2_PR_GCOV_037_027_A_020_2005_DHDH_A_20261201T012947_20261201T013022_P05036_N_F_J_001",
+  "NISAR_L2_PR_GCOV_036_027_A_021_2005_DHDH_A_20261119T013020_20261119T013055_P05036_N_F_J_001",
+  "NISAR_L2_PR_GCOV_037_027_A_021_2005_DHDH_A_20261201T013021_20261201T013056_P05036_N_F_J_001",
+  "NISAR_L2_PR_GCOV_036_027_A_022_2005_DHDH_A_20261119T013054_20261119T013129_P05036_N_F_J_001",
+  "NISAR_L2_PR_GCOV_037_027_A_022_2005_DHDH_A_20261201T013055_20261201T013130_P05036_N_F_J_001",
+  "NISAR_L2_PR_GCOV_036_027_A_023_2005_DHDH_A_20261119T013128_20261119T013203_P05036_N_F_J_001",
+  "NISAR_L2_PR_GCOV_037_027_A_023_2005_DHDH_A_20261201T013129_20261201T013204_P05036_N_F_J_001",
+  "NISAR_L2_PR_GCOV_036_027_A_024_2005_DHDH_A_20261119T013202_20261119T013237_P05036_N_F_J_001",
+  "NISAR_L2_PR_GCOV_037_027_A_024_2005_DHDH_A_20261201T013203_20261201T013238_P05036_N_F_J_001",
+  "NISAR_L2_PR_GCOV_036_027_A_025_2005_DHDH_A_20261119T013236_20261119T013311_P05036_N_F_J_001",
+  "NISAR_L2_PR_GCOV_037_027_A_025_2005_DHDH_A_20261201T013237_20261201T013312_P05036_N_F_J_001",
+  "NISAR_L2_PR_GCOV_036_027_A_026_2005_DHDH_A_20261119T013310_20261119T013345_P05036_N_F_J_001",
+  "NISAR_L2_PR_GCOV_037_027_A_026_2005_DHDH_A_20261201T013311_20261201T013346_P05036_N_F_J_001"
+ ],
+ "frame_pairs": 7,
+ "pair_id": "nov19-dec01-2026",
+ "before_date_window": [
+  "2026-11-19",
+  "2026-11-19"
+ ],
+ "after_date_window": [
+  "2026-12-01",
+  "2026-12-01"
+ ],
+ "max_composite_span_days": 7,
+ "input_audits": [
+  {
+   "scene": "NISAR_L2_PR_GCOV_036_027_A_020_2005_DHDH_A_20261119T012946_20261119T013021_P05036_N_F_J_001",
+   "polarization": "HHHH",
+   "quality_mask_used": true
+  },
+  {
+   "scene": "NISAR_L2_PR_GCOV_037_027_A_020_2005_DHDH_A_20261201T012947_20261201T013022_P05036_N_F_J_001",
+   "polarization": "HHHH",
+   "quality_mask_used": true
+  },
+  {
+   "scene": "NISAR_L2_PR_GCOV_036_027_A_021_2005_DHDH_A_20261119T013020_20261119T013055_P05036_N_F_J_001",
+   "polarization": "HHHH",
+   "quality_mask_used": true
+  },
+  {
+   "scene": "NISAR_L2_PR_GCOV_037_027_A_021_2005_DHDH_A_20261201T013021_20261201T013056_P05036_N_F_J_001",
+   "polarization": "HHHH",
+   "quality_mask_used": true
+  },
+  {
+   "scene": "NISAR_L2_PR_GCOV_036_027_A_022_2005_DHDH_A_20261119T013054_20261119T013129_P05036_N_F_J_001",
+   "polarization": "HHHH",
+   "quality_mask_used": true
+  },
+  {
+   "scene": "NISAR_L2_PR_GCOV_037_027_A_022_2005_DHDH_A_20261201T013055_20261201T013130_P05036_N_F_J_001",
+   "polarization": "HHHH",
+   "quality_mask_used": true
+  },
+  {
+   "scene": "NISAR_L2_PR_GCOV_036_027_A_023_2005_DHDH_A_20261119T013128_20261119T013203_P05036_N_F_J_001",
+   "polarization": "HHHH",
+   "quality_mask_used": true
+  },
+  {
+   "scene": "NISAR_L2_PR_GCOV_037_027_A_023_2005_DHDH_A_20261201T013129_20261201T013204_P05036_N_F_J_001",
+   "polarization": "HHHH",
+   "quality_mask_used": true
+  },
+  {
+   "scene": "NISAR_L2_PR_GCOV_036_027_A_024_2005_DHDH_A_20261119T013202_20261119T013237_P05036_N_F_J_001",
+   "polarization": "HHHH",
+   "quality_mask_used": true
+  },
+  {
+   "scene": "NISAR_L2_PR_GCOV_037_027_A_024_2005_DHDH_A_20261201T013203_20261201T013238_P05036_N_F_J_001",
+   "polarization": "HHHH",
+   "quality_mask_used": true
+  },
+  {
+   "scene": "NISAR_L2_PR_GCOV_036_027_A_025_2005_DHDH_A_20261119T013236_20261119T013311_P05036_N_F_J_001",
+   "polarization": "HHHH",
+   "quality_mask_used": true
+  },
+  {
+   "scene": "NISAR_L2_PR_GCOV_037_027_A_025_2005_DHDH_A_20261201T013237_20261201T013312_P05036_N_F_J_001",
+   "polarization": "HHHH",
+   "quality_mask_used": true
+  },
+  {
+   "scene": "NISAR_L2_PR_GCOV_036_027_A_026_2005_DHDH_A_20261119T013310_20261119T013345_P05036_N_F_J_001",
+   "polarization": "HHHH",
+   "quality_mask_used": true
+  },
+  {
+   "scene": "NISAR_L2_PR_GCOV_037_027_A_026_2005_DHDH_A_20261201T013311_20261201T013346_P05036_N_F_J_001",
+   "polarization": "HHHH",
+   "quality_mask_used": true
+  }
+ ],
+ "images": {
+  "before": "before.png",
+  "after": "after.png",
+  "water_before": "water_before.png",
+  "water_after": "water_after.png",
+  "change": "change.png",
+  "coverage": "coverage.png",
+  "reference": "reference.png"
+ },
+ "name": "caspian-sea/pairs/nov19-dec01-2026",
+ "label": "Caspian Sea basin-wide view \u00b7 2026-11-19 to 2026-12-01",
+ "lon": 50.7,
+ "lat": 41.8,
+ "encoding": "PNG RGBA: R=G=B=v, alpha 255 = valid, 0 = no data. value = lo + (v-1)/254*(hi-lo)",
+ "updated": "2026-12-03T05:19:36+00:00",
+ "elapsed_s": 705.1
+}
