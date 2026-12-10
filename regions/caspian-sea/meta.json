@@ -1,8 +1,8 @@
 {
  "type": "mosaic",
  "mode": "shore",
- "before": "2026-11-21",
- "after": "2026-12-03",
+ "before": "2026-11-26",
+ "after": "2026-12-08",
  "bbox": [
   46.5,
   36.4,
@@ -15,54 +15,47 @@
  ],
  "pol": "HHHH",
  "quality_mask": "Applied before downsampling; mask values 1..254 valid, 0 and 255 excluded",
- "quality_masked_scene_count": 14,
+ "quality_masked_scene_count": 12,
  "frame_pair_dates": [
   {
-   "before": "2026-11-21",
-   "after": "2026-12-03",
-   "track": "064",
-   "direction": "D",
-   "frame": "064"
-  },
-  {
-   "before": "2026-11-21",
-   "after": "2026-12-03",
-   "track": "064",
+   "before": "2026-11-26",
+   "after": "2026-12-08",
+   "track": "136",
    "direction": "D",
    "frame": "065"
   },
   {
-   "before": "2026-11-21",
-   "after": "2026-12-03",
-   "track": "064",
+   "before": "2026-11-26",
+   "after": "2026-12-08",
+   "track": "136",
    "direction": "D",
    "frame": "066"
   },
   {
-   "before": "2026-11-21",
-   "after": "2026-12-03",
-   "track": "064",
+   "before": "2026-11-26",
+   "after": "2026-12-08",
+   "track": "136",
    "direction": "D",
    "frame": "067"
   },
   {
-   "before": "2026-11-21",
-   "after": "2026-12-03",
-   "track": "064",
+   "before": "2026-11-26",
+   "after": "2026-12-08",
+   "track": "136",
    "direction": "D",
    "frame": "068"
   },
   {
-   "before": "2026-11-21",
-   "after": "2026-12-03",
-   "track": "064",
+   "before": "2026-11-26",
+   "after": "2026-12-08",
+   "track": "136",
    "direction": "D",
    "frame": "069"
   },
   {
-   "before": "2026-11-21",
-   "after": "2026-12-03",
-   "track": "064",
+   "before": "2026-11-26",
+   "after": "2026-12-08",
+   "track": "136",
    "direction": "D",
    "frame": "070"
   }
@@ -73,8 +66,8 @@
   0.0
  ],
  "threshold": [
-  -3.6,
-  -3.6
+  -4.1,
+  -3.9
  ],
  "stats": {
   "common_coverage_pct": 100.0,
@@ -82,14 +75,14 @@
   "after_coverage_pct": 100.0,
   "coastal_zone_common_pixels": 108021,
   "coastal_zone_coverage_pct_of_grid": 23.92,
-  "confident_coastal_pixels": 218,
+  "confident_coastal_pixels": 1099,
   "retreat_candidate_pixels": 0,
-  "advance_candidate_pixels": 65,
+  "advance_candidate_pixels": 0,
   "retreat_pct_of_confident_coastal": 0.0,
-  "advance_pct_of_confident_coastal": 29.817,
+  "advance_pct_of_confident_coastal": 0.0,
   "threshold_db": [
-   -3.6,
-   -3.6
+   -4.1,
+   -3.9
   ],
   "confidence_rules": {
    "threshold_margin_db": 2.0,
@@ -107,103 +100,91 @@
   "All contributing scenes use one consistent polarization (HHHH preferred, otherwise HVHV) and require the GCOV mask; mask values 0 and 255 are excluded before downsampling.",
   "Water classification is exploratory; wind, waves, vegetation, soil moisture and radar geometry can mimic shoreline change.",
   "coverage.png shows valid NISAR observation availability, not the shoreline. reference.png is Natural Earth reference geography, not an observation.",
-  "Processed 7 frame pairs; tile dates range from 2026-11-21 to 2026-12-03."
+  "Processed 6 frame pairs; tile dates range from 2026-11-26 to 2026-12-08."
  ],
  "scenes": [
-  "NISAR_L2_PR_GCOV_036_064_D_064_2005_DHDH_A_20261121T153043_20261121T153118_P05036_N_F_J_001",
-  "NISAR_L2_PR_GCOV_037_064_D_064_2005_DHDH_A_20261203T153044_20261203T153119_P05036_N_F_J_001",
-  "NISAR_L2_PR_GCOV_036_064_D_065_2005_DHDH_A_20261121T153117_20261121T153152_P05036_N_F_J_001",
-  "NISAR_L2_PR_GCOV_037_064_D_065_2005_DHDH_A_20261203T153118_20261203T153153_P05036_N_F_J_001",
-  "NISAR_L2_PR_GCOV_036_064_D_066_2005_DHDH_A_20261121T153151_20261121T153226_P05036_N_F_J_001",
-  "NISAR_L2_PR_GCOV_037_064_D_066_2005_DHDH_A_20261203T153152_20261203T153227_P05036_N_F_J_001",
-  "NISAR_L2_PR_GCOV_036_064_D_067_2005_DHDH_A_20261121T153225_20261121T153300_P05036_N_F_J_001",
-  "NISAR_L2_PR_GCOV_037_064_D_067_2005_DHDH_A_20261203T153226_20261203T153301_P05036_N_F_J_001",
-  "NISAR_L2_PR_GCOV_036_064_D_068_2005_DHDH_A_20261121T153259_20261121T153334_P05036_N_F_J_001",
-  "NISAR_L2_PR_GCOV_037_064_D_068_2005_DHDH_A_20261203T153300_20261203T153335_P05036_N_F_J_001",
-  "NISAR_L2_PR_GCOV_036_064_D_069_2005_DHDH_A_20261121T153333_20261121T153408_P05036_N_F_J_001",
-  "NISAR_L2_PR_GCOV_037_064_D_069_2005_DHDH_A_20261203T153334_20261203T153409_P05036_N_F_J_001",
-  "NISAR_L2_PR_GCOV_036_064_D_070_2005_DHDH_A_20261121T153407_20261121T153442_P05036_N_F_J_001",
-  "NISAR_L2_PR_GCOV_037_064_D_070_2005_DHDH_A_20261203T153408_20261203T153443_P05036_N_F_J_001"
+  "NISAR_L2_PR_GCOV_036_136_D_065_2005_DHDH_A_20261126T152258_20261126T152333_P05036_N_F_J_001",
+  "NISAR_L2_PR_GCOV_037_136_D_065_2005_DHDH_A_20261208T152259_20261208T152334_P05036_N_F_J_001",
+  "NISAR_L2_PR_GCOV_036_136_D_066_2005_DHDH_A_20261126T152332_20261126T152407_P05036_N_F_J_001",
+  "NISAR_L2_PR_GCOV_037_136_D_066_2005_DHDH_A_20261208T152333_20261208T152408_P05036_N_F_J_001",
+  "NISAR_L2_PR_GCOV_036_136_D_067_2005_DHDH_A_20261126T152406_20261126T152441_P05036_N_F_J_001",
+  "NISAR_L2_PR_GCOV_037_136_D_067_2005_DHDH_A_20261208T152407_20261208T152442_P05036_N_F_J_001",
+  "NISAR_L2_PR_GCOV_036_136_D_068_2005_DHDH_A_20261126T152440_20261126T152515_P05036_N_F_J_001",
+  "NISAR_L2_PR_GCOV_037_136_D_068_2005_DHDH_A_20261208T152441_20261208T152516_P05036_N_F_J_001",
+  "NISAR_L2_PR_GCOV_036_136_D_069_2005_DHDH_A_20261126T152514_20261126T152549_P05036_N_F_J_001",
+  "NISAR_L2_PR_GCOV_037_136_D_069_2005_DHDH_A_20261208T152515_20261208T152549_P05036_N_F_J_001",
+  "NISAR_L2_PR_GCOV_036_136_D_070_2005_DHDH_A_20261126T152548_20261126T152623_P05036_N_F_J_001",
+  "NISAR_L2_PR_GCOV_037_136_D_070_2005_DHDH_A_20261208T152548_20261208T152623_P05036_N_F_J_001"
  ],
- "frame_pairs": 7,
- "pair_id": "nov21-dec03-2026",
+ "frame_pairs": 6,
+ "pair_id": "nov26-dec08-2026",
  "before_date_window": [
-  "2026-11-21",
-  "2026-11-21"
+  "2026-11-26",
+  "2026-11-26"
  ],
  "after_date_window": [
-  "2026-12-03",
-  "2026-12-03"
+  "2026-12-08",
+  "2026-12-08"
  ],
  "max_composite_span_days": 7,
  "input_audits": [
   {
-   "scene": "NISAR_L2_PR_GCOV_036_064_D_064_2005_DHDH_A_20261121T153043_20261121T153118_P05036_N_F_J_001",
+   "scene": "NISAR_L2_PR_GCOV_036_136_D_065_2005_DHDH_A_20261126T152258_20261126T152333_P05036_N_F_J_001",
    "polarization": "HHHH",
    "quality_mask_used": true
   },
   {
-   "scene": "NISAR_L2_PR_GCOV_037_064_D_064_2005_DHDH_A_20261203T153044_20261203T153119_P05036_N_F_J_001",
+   "scene": "NISAR_L2_PR_GCOV_037_136_D_065_2005_DHDH_A_20261208T152259_20261208T152334_P05036_N_F_J_001",
    "polarization": "HHHH",
    "quality_mask_used": true
   },
   {
-   "scene": "NISAR_L2_PR_GCOV_036_064_D_065_2005_DHDH_A_20261121T153117_20261121T153152_P05036_N_F_J_001",
+   "scene": "NISAR_L2_PR_GCOV_036_136_D_066_2005_DHDH_A_20261126T152332_20261126T152407_P05036_N_F_J_001",
    "polarization": "HHHH",
    "quality_mask_used": true
   },
   {
-   "scene": "NISAR_L2_PR_GCOV_037_064_D_065_2005_DHDH_A_20261203T153118_20261203T153153_P05036_N_F_J_001",
+   "scene": "NISAR_L2_PR_GCOV_037_136_D_066_2005_DHDH_A_20261208T152333_20261208T152408_P05036_N_F_J_001",
    "polarization": "HHHH",
    "quality_mask_used": true
   },
   {
-   "scene": "NISAR_L2_PR_GCOV_036_064_D_066_2005_DHDH_A_20261121T153151_20261121T153226_P05036_N_F_J_001",
+   "scene": "NISAR_L2_PR_GCOV_036_136_D_067_2005_DHDH_A_20261126T152406_20261126T152441_P05036_N_F_J_001",
    "polarization": "HHHH",
    "quality_mask_used": true
   },
   {
-   "scene": "NISAR_L2_PR_GCOV_037_064_D_066_2005_DHDH_A_20261203T153152_20261203T153227_P05036_N_F_J_001",
+   "scene": "NISAR_L2_PR_GCOV_037_136_D_067_2005_DHDH_A_20261208T152407_20261208T152442_P05036_N_F_J_001",
    "polarization": "HHHH",
    "quality_mask_used": true
   },
   {
-   "scene": "NISAR_L2_PR_GCOV_036_064_D_067_2005_DHDH_A_20261121T153225_20261121T153300_P05036_N_F_J_001",
+   "scene": "NISAR_L2_PR_GCOV_036_136_D_068_2005_DHDH_A_20261126T152440_20261126T152515_P05036_N_F_J_001",
    "polarization": "HHHH",
    "quality_mask_used": true
   },
   {
-   "scene": "NISAR_L2_PR_GCOV_037_064_D_067_2005_DHDH_A_20261203T153226_20261203T153301_P05036_N_F_J_001",
+   "scene": "NISAR_L2_PR_GCOV_037_136_D_068_2005_DHDH_A_20261208T152441_20261208T152516_P05036_N_F_J_001",
    "polarization": "HHHH",
    "quality_mask_used": true
   },
   {
-   "scene": "NISAR_L2_PR_GCOV_036_064_D_068_2005_DHDH_A_20261121T153259_20261121T153334_P05036_N_F_J_001",
+   "scene": "NISAR_L2_PR_GCOV_036_136_D_069_2005_DHDH_A_20261126T152514_20261126T152549_P05036_N_F_J_001",
    "polarization": "HHHH",
    "quality_mask_used": true
   },
   {
-   "scene": "NISAR_L2_PR_GCOV_037_064_D_068_2005_DHDH_A_20261203T153300_20261203T153335_P05036_N_F_J_001",
+   "scene": "NISAR_L2_PR_GCOV_037_136_D_069_2005_DHDH_A_20261208T152515_20261208T152549_P05036_N_F_J_001",
    "polarization": "HHHH",
    "quality_mask_used": true
   },
   {
-   "scene": "NISAR_L2_PR_GCOV_036_064_D_069_2005_DHDH_A_20261121T153333_20261121T153408_P05036_N_F_J_001",
+   "scene": "NISAR_L2_PR_GCOV_036_136_D_070_2005_DHDH_A_20261126T152548_20261126T152623_P05036_N_F_J_001",
    "polarization": "HHHH",
    "quality_mask_used": true
   },
   {
-   "scene": "NISAR_L2_PR_GCOV_037_064_D_069_2005_DHDH_A_20261203T153334_20261203T153409_P05036_N_F_J_001",
-   "polarization": "HHHH",
-   "quality_mask_used": true
-  },
-  {
-   "scene": "NISAR_L2_PR_GCOV_036_064_D_070_2005_DHDH_A_20261121T153407_20261121T153442_P05036_N_F_J_001",
-   "polarization": "HHHH",
-   "quality_mask_used": true
-  },
-  {
-   "scene": "NISAR_L2_PR_GCOV_037_064_D_070_2005_DHDH_A_20261203T153408_20261203T153443_P05036_N_F_J_001",
+   "scene": "NISAR_L2_PR_GCOV_037_136_D_070_2005_DHDH_A_20261208T152548_20261208T152623_P05036_N_F_J_001",
    "polarization": "HHHH",
    "quality_mask_used": true
   }
@@ -217,14 +198,31 @@
   "coverage": "coverage.png",
   "reference": "reference.png"
  },
- "name": "caspian-sea/pairs/nov21-dec03-2026",
- "label": "Caspian Sea basin-wide view \u00b7 2026-11-21 to 2026-12-03",
+ "name": "caspian-sea/pairs/nov26-dec08-2026",
+ "label": "Caspian Sea basin-wide view \u00b7 2026-11-26 to 2026-12-08",
  "lon": 50.7,
  "lat": 41.8,
  "encoding": "PNG RGBA: R=G=B=v, alpha 255 = valid, 0 = no data. value = lo + (v-1)/254*(hi-lo)",
- "updated": "2026-12-06T14:42:21+00:00",
- "elapsed_s": 621.2,
+ "updated": "2026-12-10T21:03:33+00:00",
+ "elapsed_s": 396.3,
  "available_pairs": [
+  {
+   "id": "nov26-dec08-2026",
+   "folder": "pairs/nov26-dec08-2026/",
+   "before": "2026-11-26",
+   "after": "2026-12-08",
+   "pol": "HHHH",
+   "updated": "2026-12-10T21:03:33+00:00",
+   "images": {
+    "before": "before.png",
+    "after": "after.png",
+    "water_before": "water_before.png",
+    "water_after": "water_after.png",
+    "change": "change.png",
+    "coverage": "coverage.png",
+    "reference": "reference.png"
+   }
+  },
   {
    "id": "nov21-dec03-2026",
    "folder": "pairs/nov21-dec03-2026/",
