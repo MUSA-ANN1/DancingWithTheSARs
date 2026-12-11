@@ -224,6 +224,23 @@
    }
   },
   {
+   "id": "nov23-dec05-2026",
+   "folder": "pairs/nov23-dec05-2026/",
+   "before": "2026-11-23",
+   "after": "2026-12-05",
+   "pol": "HHHH",
+   "updated": "2026-12-11T22:43:22+00:00",
+   "images": {
+    "before": "before.png",
+    "after": "after.png",
+    "water_before": "water_before.png",
+    "water_after": "water_after.png",
+    "change": "change.png",
+    "coverage": "coverage.png",
+    "reference": "reference.png"
+   }
+  },
+  {
    "id": "nov21-dec03-2026",
    "folder": "pairs/nov21-dec03-2026/",
    "before": "2026-11-21",
