@@ -1,6 +1,6 @@
 {
  "name": "caspian-sea",
- "generated": "2026-12-17T11:58:54+00:00",
+ "generated": "2026-12-18T11:34:55+00:00",
  "count": 39,
  "pairs": [
   {
@@ -669,9 +669,21 @@
  ],
  "errors": [
   {
+   "id": "dec04-dec16-2026",
+   "before": "2026-12-04",
+   "after": "2026-12-16",
+   "error": "All-NaN slice encountered"
+  },
+  {
    "id": "nov25-dec07-2026",
    "before": "2026-11-25",
    "after": "2026-12-07",
+   "error": "All-NaN slice encountered"
+  },
+  {
+   "id": "nov22-dec04-2026",
+   "before": "2026-11-22",
+   "after": "2026-12-04",
    "error": "All-NaN slice encountered"
   }
  ]
