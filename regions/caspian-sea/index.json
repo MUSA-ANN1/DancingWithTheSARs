@@ -1,6 +1,6 @@
 {
  "name": "caspian-sea",
- "generated": "2026-12-27T12:14:22+00:00",
+ "generated": "2026-12-28T14:33:19+00:00",
  "count": 45,
  "pairs": [
   {
@@ -771,9 +771,21 @@
  ],
  "errors": [
   {
+   "id": "nov28-dec22-2026",
+   "before": "2026-11-28",
+   "after": "2026-12-22",
+   "error": "Only 0 common pixels across Caspian mosaic; refusing misleading comparison."
+  },
+  {
    "id": "dec07-dec19-2026",
    "before": "2026-12-07",
    "after": "2026-12-19",
+   "error": "All-NaN slice encountered"
+  },
+  {
+   "id": "dec04-dec16-2026",
+   "before": "2026-12-04",
+   "after": "2026-12-16",
    "error": "All-NaN slice encountered"
   }
  ]
