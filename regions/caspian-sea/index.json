@@ -1,8 +1,25 @@
 {
  "name": "caspian-sea",
- "generated": "2026-12-28T14:33:19+00:00",
- "count": 45,
+ "generated": "2026-12-29T13:47:52+00:00",
+ "count": 47,
  "pairs": [
+  {
+   "id": "dec15-dec27-2026",
+   "folder": "pairs/dec15-dec27-2026/",
+   "before": "2026-12-15",
+   "after": "2026-12-27",
+   "pol": "HHHH",
+   "updated": "2026-12-29T13:43:07+00:00",
+   "images": {
+    "before": "before.png",
+    "after": "after.png",
+    "water_before": "water_before.png",
+    "water_after": "water_after.png",
+    "change": "change.png",
+    "coverage": "coverage.png",
+    "reference": "reference.png"
+   }
+  },
   {
    "id": "dec13-dec25-2026",
    "folder": "pairs/dec13-dec25-2026/",
@@ -27,6 +44,23 @@
    "after": "2026-12-24",
    "pol": "HHHH",
    "updated": "2026-12-27T12:11:14+00:00",
+   "images": {
+    "before": "before.png",
+    "after": "after.png",
+    "water_before": "water_before.png",
+    "water_after": "water_after.png",
+    "change": "change.png",
+    "coverage": "coverage.png",
+    "reference": "reference.png"
+   }
+  },
+  {
+   "id": "dec11-dec23-2026",
+   "folder": "pairs/dec11-dec23-2026/",
+   "before": "2026-12-11",
+   "after": "2026-12-23",
+   "pol": "HHHH",
+   "updated": "2026-12-29T13:46:54+00:00",
    "images": {
     "before": "before.png",
     "after": "after.png",
@@ -775,18 +809,6 @@
    "before": "2026-11-28",
    "after": "2026-12-22",
    "error": "Only 0 common pixels across Caspian mosaic; refusing misleading comparison."
-  },
-  {
-   "id": "dec07-dec19-2026",
-   "before": "2026-12-07",
-   "after": "2026-12-19",
-   "error": "All-NaN slice encountered"
-  },
-  {
-   "id": "dec04-dec16-2026",
-   "before": "2026-12-04",
-   "after": "2026-12-16",
-   "error": "All-NaN slice encountered"
   }
  ]
 }
