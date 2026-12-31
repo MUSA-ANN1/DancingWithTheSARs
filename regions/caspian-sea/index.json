@@ -1,8 +1,25 @@
 {
  "name": "caspian-sea",
- "generated": "2026-12-30T13:03:03+00:00",
- "count": 47,
+ "generated": "2026-12-31T13:21:27+00:00",
+ "count": 48,
  "pairs": [
+  {
+   "id": "dec17-dec29-2026",
+   "folder": "pairs/dec17-dec29-2026/",
+   "before": "2026-12-17",
+   "after": "2026-12-29",
+   "pol": "HHHH",
+   "updated": "2026-12-31T13:16:22+00:00",
+   "images": {
+    "before": "before.png",
+    "after": "after.png",
+    "water_before": "water_before.png",
+    "water_after": "water_after.png",
+    "change": "change.png",
+    "coverage": "coverage.png",
+    "reference": "reference.png"
+   }
+  },
   {
    "id": "dec15-dec27-2026",
    "folder": "pairs/dec15-dec27-2026/",
@@ -814,12 +831,6 @@
    "id": "dec07-dec19-2026",
    "before": "2026-12-07",
    "after": "2026-12-19",
-   "error": "All-NaN slice encountered"
-  },
-  {
-   "id": "dec04-dec16-2026",
-   "before": "2026-12-04",
-   "after": "2026-12-16",
    "error": "All-NaN slice encountered"
   }
  ]
