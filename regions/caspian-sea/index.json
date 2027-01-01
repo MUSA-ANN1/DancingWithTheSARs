@@ -1,8 +1,25 @@
 {
  "name": "caspian-sea",
- "generated": "2026-12-31T13:21:27+00:00",
- "count": 48,
+ "generated": "2027-01-01T13:55:12+00:00",
+ "count": 49,
  "pairs": [
+  {
+   "id": "dec18-dec30-2026",
+   "folder": "pairs/dec18-dec30-2026/",
+   "before": "2026-12-18",
+   "after": "2026-12-30",
+   "pol": "HHHH",
+   "updated": "2027-01-01T13:51:25+00:00",
+   "images": {
+    "before": "before.png",
+    "after": "after.png",
+    "water_before": "water_before.png",
+    "water_after": "water_after.png",
+    "change": "change.png",
+    "coverage": "coverage.png",
+    "reference": "reference.png"
+   }
+  },
   {
    "id": "dec17-dec29-2026",
    "folder": "pairs/dec17-dec29-2026/",
